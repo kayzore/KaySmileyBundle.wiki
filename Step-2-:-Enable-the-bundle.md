@@ -18,5 +18,6 @@ class AppKernel extends Kernel
         );
     }
 }
+```
 
 Then go to chapter [Step 3 : Usage](https://github.com/kayzore/KaySmileyBundle/wiki/Step-3-:-Usage)

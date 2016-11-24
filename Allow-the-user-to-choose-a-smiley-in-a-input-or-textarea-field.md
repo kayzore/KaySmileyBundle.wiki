@@ -42,4 +42,5 @@ $(document).ready(function(){
     ;
 });
 ```
-SmileyBundle uses At.js, if you do not want to use the SmileyBundle implementation or have more information about At.js : [At.js GitHub](https://github.com/ichord/At.js)
+
+SmileyBundle uses At.js, if you don't want to use the SmileyBundle implementation or want more information about its use, go to the repository [At.js GitHub](https://github.com/ichord/At.js)

@@ -31,11 +31,10 @@ Add to your textarea or input the class inputKaySmiley
 ### Step 2 : Usage
 ``` javascript
 $(document).ready(function(){
-    var urlAjax = Routing.generate('kay_smiley_get_json_list_smiley');
     $('.inputKaySmiley')
         .atwho({
             at: ":",
-            data: urlAjax,
+            data: '{{ path('kay_smiley_get_json_list_smiley') }}',
             displayTpl: '<li><img src="${urlSmiley}" alt="Smiley"/></li>',
             insertTpl: "${symbole}",
             limit: 50

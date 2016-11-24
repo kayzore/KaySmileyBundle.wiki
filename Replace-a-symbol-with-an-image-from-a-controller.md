@@ -11,7 +11,7 @@ checkSmiley function replaces all symbols in img marked :
 $message is a string var contain "Hello World :)"
 */
 $textFormat = $smileyService->checkSmiley($message);
-// $textFormat contain now "Hello World <img src="/bundles/kaystrformat/img/smiley/happy1.png" class="kaySmileyImg">"
+// $textFormat contain now "Hello World <img src="/bundles/kaysmiley/images/happy1.png" class="kaySmileyImg">"
 
 
 // If you want to get all symbols in json format :

@@ -11,4 +11,4 @@ This command requires you to have Composer installed globally, as explained
 in the [installation chapter](https://getcomposer.org/doc/00-intro.md)
 of the Composer documentation.
 
-Ensuite passez au chapitre [Step 2 : Enable the bundle](https://github.com/kayzore/KaySmileyBundle/wiki/Step-2-:-Enable-the-bundle)
+Then go to chapter [Step 2 : Enable the bundle](https://github.com/kayzore/KaySmileyBundle/wiki/Step-2-:-Enable-the-bundle)

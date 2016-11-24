@@ -1,0 +1,1 @@
+## Replace a symbol with an image from a controller
